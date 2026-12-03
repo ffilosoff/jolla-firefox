@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Firefox (desktop)
+Comment=Mozilla Firefox, linux-aarch64 build, native Wayland window
+Icon=/home/defaultuser/opt/firefox/browser/chrome/icons/default/default128.png
+Exec=/home/defaultuser/opt/firefox-run.sh
+X-Nemo-Application-Type=no-invoker
+X-Nemo-Single-Instance=no
