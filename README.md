@@ -106,3 +106,8 @@ Crash stack without symbols: addresses → offsets in `libxul.so` → build-id �
 - Scrolling a long menu with a finger does not work (a touch on a menu becomes a tap).
 - The keyboard covers the bottom of the window: the window does not shrink yet when it appears.
 - No hardware acceleration; video is heavy.
+
+## License
+
+MIT, see [LICENSE](LICENSE). This covers the scripts and sources in this repository only; Firefox and
+the Debian libraries it downloads keep their own licenses (MPL 2.0, LGPL, etc.).
